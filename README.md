@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SitePulse — Simple Website Availability Checker
 
 SitePulse is a modern, full-stack website availability monitoring dashboard built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **shadcn/ui-style components**, **Motion**, **Recharts**, and an **Express.js** backend.
@@ -143,3 +144,6 @@ npm start
 | `DELETE` | `/api/monitors/:id` | Remove a monitored website |
 | `GET` | `/api/history` | Retrieve monitoring history (optional `?status=online|offline`) |
 | `DELETE` | `/api/history` | Clear monitoring history |
+=======
+# SitePulse
+>>>>>>> 696ea9be191656f72e29877a6ea34a26cf337a7e
